@@ -23,16 +23,16 @@
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---|---|
-| 🔍 **Smart Detection** | Automatically finds **"Friends"** or **"More Options"** (⋯) buttons, regardless of Facebook's UI language — supports **English**, **Arabic**, and **French** variants |
-| 🛡️ **Anti-Ban Engine** | Randomized min/max delays between every action, plus **batch pause** after N removals to mimic human behavior |
-| 📊 **Live Stats Panel** | Real-time **removed count**, **session timer**, and **rate (removals/min)** with animated counter |
-| ⚙️ **Advanced Controls** | Configurable batch size, batch pause duration, and session limit — all from the GUI |
-| 🖱️ **Draggable GUI** | Floating panel can be repositioned anywhere on screen — mouse and touch supported |
-| 🔄 **Auto-Scroll** | Automatically scrolls down to load more friends once the current viewport is processed |
+|  **Smart Detection** | Automatically finds **"Friends"** or **"More Options"** (⋯) buttons, regardless of Facebook's UI language — supports **English**, **Arabic**, and **French** variants |
+|  **Anti-Ban Engine** | Randomized min/max delays between every action, plus **batch pause** after N removals to mimic human behavior |
+|  **Live Stats Panel** | Real-time **removed count**, **session timer**, and **rate (removals/min)** with animated counter |
+|  **Advanced Controls** | Configurable batch size, batch pause duration, and session limit — all from the GUI |
+|  **Draggable GUI** | Floating panel can be repositioned anywhere on screen — mouse and touch supported |
+|  **Auto-Scroll** | Automatically scrolls down to load more friends once the current viewport is processed |
 
 ---
 
@@ -42,7 +42,7 @@
 > GUI on load — all controls available before starting.
 
 <div align="center">
-  <img src="screenshots/Screenshot_2026-03-03_052537.png" width="260" alt="GUI - Ready state"/>
+  <img src="screenshots/Screenshot_2026-03-03_052537.jpg" width="260" alt="GUI - Ready state"/>
 </div>
 
 ---
@@ -51,7 +51,7 @@
 > Panel shown live on the Facebook friends page while the script is running.
 
 <div align="center">
-  <img src="screenshots/Screenshot_2026-03-03_052348.png" width="600" alt="Script running on Facebook"/>
+  <img src="screenshots/Screenshot_2026-03-03_052348.jpg" width="600" alt="Script running on Facebook"/>
 </div>
 
 ---
@@ -60,7 +60,7 @@
 > The status bar shows a live countdown during the randomized delay between actions.
 
 <div align="center">
-  <img src="screenshots/Screenshot_2026-03-03_052702.png" width="260" alt="Anti-ban cooldown active"/>
+  <img src="screenshots/Screenshot_2026-03-03_052702.jpg" width="260" alt="Anti-ban cooldown active"/>
 </div>
 
 ---
@@ -69,7 +69,7 @@
 > Batch control and session limit settings revealed by clicking "Advanced settings".
 
 <div align="center">
-  <img src="screenshots/Screenshot_2026-03-03_052608.png" width="260" alt="Advanced settings expanded"/>
+  <img src="screenshots/Screenshot_2026-03-03_052608.jpg" width="260" alt="Advanced settings expanded"/>
 </div>
 
 ---
@@ -78,7 +78,7 @@
 > The script loaded correctly via Tampermonkey. The code visible in DevTools confirms the script is running as a userscript — **not** pasted into the console.
 
 <div align="center">
-  <img src="screenshots/Screenshot_2026-03-03_052620.png" width="700" alt="DevTools console showing script injection"/>
+  <img src="screenshots/Screenshot_2026-03-03_052620.jpg" width="700" alt="DevTools console showing script injection"/>
 </div>
 
 ---
@@ -87,7 +87,7 @@
 > Facebook shows this warning when DevTools is open. This is a **browser security feature** and does **not** affect the script. The script runs via Tampermonkey, not the console.
 
 <div align="center">
-  <img src="screenshots/Screenshot_2026-03-03_052423.png" width="360" alt="Facebook Stop self-XSS warning"/>
+  <img src="screenshots/Screenshot_2026-03-03_052423.jpg" width="360" alt="Facebook Stop self-XSS warning"/>
 </div>
 
 > [!NOTE]
@@ -150,7 +150,7 @@ Running automated scripts on Facebook **violates their [Terms of Service](https:
 
 <div align="center">
 
-Developed with ❤️ by **[Mohamed Gomaa](https://github.com/)**
+Developed with ❤️ by **[Mohamed Gomaa](https://github.com/mohgomaa-art/)**
 
 **© All Rights Reserved**
 
